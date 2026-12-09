@@ -1,0 +1,9 @@
+int v[5];
+para (int i = 0; i < 5; i = i + 1) {
+    leia(v[i]);
+}
+int soma = 0;
+para (int i = 0; i < 5; i = i + 1) {
+    soma = soma + v[i];
+}
+escreva("soma = ", soma);

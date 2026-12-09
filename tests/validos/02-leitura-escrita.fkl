@@ -1,0 +1,5 @@
+string nome;
+int idade;
+leia(nome);
+leia(idade);
+escreva(nome, " tem ", idade, " anos.");

@@ -1,0 +1,30 @@
+// Problema: media ponderada de um aluno em 4 avaliacoes.
+// Pesos fixos 1, 2, 3 e 4. Conceito: excelente (>= 9), aprovado (>= 6),
+// reprovado (< 6).
+float notas[4];
+float pesos[4];
+pesos[0] = 1.0;
+pesos[1] = 2.0;
+pesos[2] = 3.0;
+pesos[3] = 4.0;
+
+float somaPonderada = 0.0;
+float somaPesos = 0.0;
+para (int i = 0; i < 4; i = i + 1) {
+    escreva("Nota ", i + 1, ": ");
+    leia(notas[i]);
+    somaPonderada = somaPonderada + notas[i] * pesos[i];
+    somaPesos = somaPesos + pesos[i];
+}
+
+float media = somaPonderada / somaPesos;
+escreva("Média ponderada: ", media);
+se (media >= 6.0) {
+    se (media >= 9.0) {
+        escreva("Excelente");
+    } senao {
+        escreva("Aprovado");
+    }
+} senao {
+    escreva("Reprovado");
+}

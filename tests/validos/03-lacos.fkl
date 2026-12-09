@@ -1,0 +1,8 @@
+int i = 1;
+enquanto (i <= 3) {
+    escreva(i);
+    i = i + 1;
+}
+para (int j = 10; j >= 8; j = j - 1) {
+    escreva(j);
+}

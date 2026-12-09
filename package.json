@@ -1,0 +1,31 @@
+{
+  "name": "fk-language",
+  "version": "1.0.0",
+  "description": "FK Language: linguagem de programação compilada para JavaScript (arquivos .fkl)",
+  "main": "dist/compiler.js",
+  "bin": {
+    "fkc": "dist/cli.js"
+  },
+  "scripts": {
+    "grammar": "nearleyc src/grammar.ne -o src/grammar.generated.js",
+    "build": "tsc -p tsconfig.build.json",
+    "cli": "node dist/cli.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "moo": "^0.5.3",
+    "nearley": "^2.20.1"
+  },
+  "devDependencies": {
+    "@types/moo": "^0.5.10",
+    "@types/nearley": "^2.11.5",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
