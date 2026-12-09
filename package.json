@@ -9,7 +9,7 @@
   "scripts": {
     "grammar": "nearleyc src/grammar.ne -o src/grammar.generated.js",
     "build": "tsc -p tsconfig.build.json",
-    "cli": "node dist/cli.js",
+    "fkc": "node dist/cli.js",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
