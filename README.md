@@ -87,7 +87,7 @@ vai rodar** (uma vez por máquina):
 ```bash
 pnpm build   # o bin aponta para dist/cli.js
 npm link     # registra o comando fkc no diretório bin global
-fkc exemplos/media-ponderada.fkl
+pnpm fkc exemplos/media-ponderada.fkl
 ```
 
 Se o shell responder `command not found`, o diretório bin global do npm
