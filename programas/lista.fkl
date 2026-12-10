@@ -1,0 +1,25 @@
+int count = 0;
+string pessoas[10];
+int idade[10];
+string email[10];
+string continuar = "c";
+
+enquanto(count < 10 && continuar == "c") {
+    escreva("qual o nome da ", count+1, "° pessoa");
+    leia(pessoas[count]);
+    escreva("qual a idade da ", count+1, "° pessoa");
+    leia(idade[count]);
+    escreva("qual o email da ", count+1, "° pessoa");
+    leia(email[count]);
+    count=count+1;
+    escreva("Digite 'c' para continuar ou 'f' para finalizar ");
+    leia(continuar);
+}
+
+escreva("\n-------------------");
+para(int c = 0;c < count; c=c+1) {
+    escreva("Nome: ", pessoas[c]);
+    escreva("Idade: ", idade[c]);
+    escreva("email: ", email[c]);
+    escreva("\n-------------------");
+}

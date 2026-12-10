@@ -3,6 +3,8 @@ float n2[2];
 float m=0;
 
 escreva("digite as duas notas da N1");
+int var = 0;
+escreva(var);
 
 para (int i=0; i<2; i=i+1) {
     leia(n1[i]);
@@ -16,10 +18,15 @@ para (int i=0; i<2; i=i+1) {
 
 m = ((((n1[0]+n1[1])/2)*2)+(((n2[0]+n2[1])/2)*3))/5;
 
-se (m>=7) {
+bool b[2];
+b[0] = (m>=7);
+b[1] = (m>=3);
+
+
+se (b[0]) {
     escreva("APROVADO: ", m);
 } senao {
-    se (m>=3) {
+    se (b[1]) {
         escreva("vai para a final: ", m);
     } senao {
         escreva("reprovado: ", m);
